@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "node init && tsx watch src/app/server.ts",
-    "build": "node init && tsc",
-    "start": "node init && node dist/app/server.ts",
+    "dev": "tsx watch src/app/server.ts",
+    "build": "tsc",
+    "start": "node dist/app/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
